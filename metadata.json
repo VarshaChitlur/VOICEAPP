@@ -1,0 +1,6 @@
+{
+  "name": "AssemblyAI Transcribe",
+  "description": "An application integrating AssemblyAI Speech-to-Text API and LLM analysis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
